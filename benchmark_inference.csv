@@ -1,0 +1,11 @@
+device,model,infer_ms
+M2-GPU,tiny,0.938697
+M2-GPU,small,0.465533
+M2-GPU,medium,0.734672
+M2-GPU,large,0.626825
+M2-GPU,xlarge,0.982050
+M2-CPU,tiny,0.662040
+M2-CPU,small,0.876740
+M2-CPU,medium,1.622850
+M2-CPU,large,1.455101
+M2-CPU,xlarge,4.780032
